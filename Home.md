@@ -6,7 +6,7 @@ Our idea is to create a webapp using Node, Express, Vue and Mongo. Some call it 
 
 ## Feature request or bug report
 
-1. Add it into Issues and name it accordingly. F for feature, B for bugs and M for meta.
+1. Add it into Issues and tag it accordingly!
 
 ## Gitflow
 
